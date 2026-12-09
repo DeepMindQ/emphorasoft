@@ -1,0 +1,2 @@
+# Oracle-first homepage opening
+Removed generic building photograph and three-word slogan. Added a bespoke interactive SVG conceptual architecture, four selectable Oracle layers with context and dedicated internal links, stronger business-led positioning, and a quieter global header and customer strip. All 39 original logo assets and existing inner pages retained. Browser and visual acceptance pending; no production-domain changes.
