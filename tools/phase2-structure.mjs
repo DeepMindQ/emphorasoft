@@ -1,0 +1,4 @@
+import fs from 'node:fs/promises';import assert from 'node:assert/strict';
+const keys=['netsuite','fusion-erp','epm','hcm','scm','cx','integration','database','oci','ai','analytics','legacy'];
+for(const k of keys){const h=await fs.readFile('solutions/'+k+'/index.html','utf8');assert.match(h,/aria-label="On this practice page"/);assert.match(h,/id="pr-scenario"/);assert.doesNotMatch(h,/<section class="section light"><div class="shell inner-content">/);assert.doesNotMatch(h,/href="https?:\/\/docs\.oracle\.com/);const ids=new Set([...h.matchAll(/\sid="([^"]+)"/g)].map(x=>x[1]));for(const a of h.matchAll(/href="#([^"]+)"/g))assert.ok(ids.has(a[1]),k+' missing anchor '+a[1]);}
+const h=await fs.readFile('index.html','utf8');assert.match(h,/class="e11-body phase2-home"/);assert.equal([...h.matchAll(/<div data-client(?: hidden)?>/g)].length,39);assert.match(h,/class="v10-hero"/);console.log('12 practice structures and homepage customer portfolio verified');

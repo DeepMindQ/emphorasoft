@@ -92,3 +92,19 @@ main .directory article{grid-template-columns:26px minmax(0,1fr)}main .directory
 .corporate-footer .cf-main{grid-template-columns:minmax(0,1fr);gap:24px}.corporate-footer .cf-main a{padding-block:9px}.corporate-footer .cf-social a{min-height:44px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* P1.12: measured contrast and keyboard scrolling defects, not test exceptions. */
+main .e11-trust-foot>span{color:#3d5662}
+main .e11-transform .theme-list button:not([aria-pressed=true]) small{color:#00556d}
+main .ki-home .ki-label,main .ki-library .ki-label,main .ki-matrix .ki-label,main .ki-related .ki-label{color:#00536a}
+main .e11-convert .e11-label{color:#004a60}
+main .ec17-brief{background:#fff;color:#193440;padding:20px}
+main .ec17-brief h2,main .ec17-brief h3{color:#193440}
+main .ec17-brief p{color:#344d59}
+main .ec17-knowledge a small{color:#00536a}
+main .f12-finance .f12-tag,main .f12-section .f12-tag,main .ec14-hero:not([data-mode=stack]):not([data-mode=matrix]) .ec14-tag,main .ec14-output .ec14-tag,main .ec17-hero:not([data-page=ai-lab]):not([data-page=executive-studio]):not([data-page=knowledge-centre]) .ec17-tag{color:#00536a}
+main .inner-content aside .eyebrow,main .section.light .eyebrow,main .v7-heading .eyebrow,main .section.related .eyebrow,main .tech-depth .tech-kpis small,main .value-grid article small{color:#00536a}
+main .tech-kpis article span{color:#3d5662}
+main .scenario:not([aria-pressed=true]) small{color:#00536a}
+main :is(.v7-scroll,.v7-swim,.f12-table-scroll,.p13-scroll,.p13-swim,.ki-matrix):focus-visible{outline:3px solid #00718b;outline-offset:3px}
+@media(max-width:600px){main .ec17-brief{padding:12px}}
