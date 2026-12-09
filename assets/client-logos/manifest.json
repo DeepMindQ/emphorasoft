@@ -1,0 +1,275 @@
+[
+  {
+    "index": 0,
+    "name": "Acme Paper Supply",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/AcmePaperSupply.webp",
+    "path": "assets/client-logos/client-0.webp",
+    "bytes": 4406
+  },
+  {
+    "index": 1,
+    "name": "Aerostar",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Aerostar.webp",
+    "path": "assets/client-logos/client-1.webp",
+    "bytes": 4788
+  },
+  {
+    "index": 2,
+    "name": "Ahuja & Valecha",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/AhujaValecha.webp",
+    "path": "assets/client-logos/client-2.webp",
+    "bytes": 2162
+  },
+  {
+    "index": 3,
+    "name": "AyurVaid",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/AyurVaid.webp",
+    "path": "assets/client-logos/client-3.webp",
+    "bytes": 41704
+  },
+  {
+    "index": 4,
+    "name": "B & Co",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/B.webp",
+    "path": "assets/client-logos/client-4.webp",
+    "bytes": 904
+  },
+  {
+    "index": 5,
+    "name": "Bambino",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Bambino.webp",
+    "path": "assets/client-logos/client-5.webp",
+    "bytes": 5112
+  },
+  {
+    "index": 6,
+    "name": "ClearTax",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Cleartax.svg",
+    "path": "assets/client-logos/client-6.svg",
+    "bytes": 4962
+  },
+  {
+    "index": 7,
+    "name": "Cygnet One",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Cygnetone.svg",
+    "path": "assets/client-logos/client-7.svg",
+    "bytes": 4894
+  },
+  {
+    "index": 8,
+    "name": "Dadu's",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Dadus.avif",
+    "path": "assets/client-logos/client-8.avif",
+    "bytes": 8605
+  },
+  {
+    "index": 9,
+    "name": "Evergreen",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Evergreen.webp",
+    "path": "assets/client-logos/client-9.webp",
+    "bytes": 5348
+  },
+  {
+    "index": 10,
+    "name": "First Shift",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/FirstShift.webp",
+    "path": "assets/client-logos/client-10.webp",
+    "bytes": 3176
+  },
+  {
+    "index": 11,
+    "name": "Four Winds",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/FourWinds.webp",
+    "path": "assets/client-logos/client-11.webp",
+    "bytes": 4002
+  },
+  {
+    "index": 12,
+    "name": "Gallery Dept",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Gallery.webp",
+    "path": "assets/client-logos/client-12.webp",
+    "bytes": 6602
+  },
+  {
+    "index": 13,
+    "name": "Girl Scouts",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Girlscouts.webp",
+    "path": "assets/client-logos/client-13.webp",
+    "bytes": 5350
+  },
+  {
+    "index": 14,
+    "name": "GoMobile",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Gomobile.webp",
+    "path": "assets/client-logos/client-14.webp",
+    "bytes": 2102
+  },
+  {
+    "index": 15,
+    "name": "Good Day Chocolate",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/GooddayChocolate.webp",
+    "path": "assets/client-logos/client-15.webp",
+    "bytes": 3526
+  },
+  {
+    "index": 16,
+    "name": "Hubtwn",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Hubtwn.webp",
+    "path": "assets/client-logos/client-16.webp",
+    "bytes": 1832
+  },
+  {
+    "index": 17,
+    "name": "Izil",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Izil.webp",
+    "path": "assets/client-logos/client-17.webp",
+    "bytes": 3932
+  },
+  {
+    "index": 18,
+    "name": "Kimmie Candy",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/KimmieCandy.webp",
+    "path": "assets/client-logos/client-18.webp",
+    "bytes": 5932
+  },
+  {
+    "index": 19,
+    "name": "Kore.ai",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/KoreAi.svg",
+    "path": "assets/client-logos/client-19.svg",
+    "bytes": 12859
+  },
+  {
+    "index": 20,
+    "name": "Lighting Co.",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Lighting.webp",
+    "path": "assets/client-logos/client-20.webp",
+    "bytes": 7714
+  },
+  {
+    "index": 21,
+    "name": "Mages Institute",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/MagesInstitute.webp",
+    "path": "assets/client-logos/client-21.webp",
+    "bytes": 11438
+  },
+  {
+    "index": 22,
+    "name": "Netradyne",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Netradyne.webp",
+    "path": "assets/client-logos/client-22.webp",
+    "bytes": 3166
+  },
+  {
+    "index": 23,
+    "name": "Ninja Van",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/NinjaVan.webp",
+    "path": "assets/client-logos/client-23.webp",
+    "bytes": 41032
+  },
+  {
+    "index": 24,
+    "name": "Pandaflow",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Pandaflow.webp",
+    "path": "assets/client-logos/client-24.webp",
+    "bytes": 2548
+  },
+  {
+    "index": 25,
+    "name": "Powersoft",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Powersoft.webp",
+    "path": "assets/client-logos/client-25.webp",
+    "bytes": 2566
+  },
+  {
+    "index": 26,
+    "name": "Priano",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Priano.webp",
+    "path": "assets/client-logos/client-26.webp",
+    "bytes": 3028
+  },
+  {
+    "index": 27,
+    "name": "QueueBuster",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Queuebuster.webp",
+    "path": "assets/client-logos/client-27.webp",
+    "bytes": 3800
+  },
+  {
+    "index": 28,
+    "name": "SH Industries",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Sh.webp",
+    "path": "assets/client-logos/client-28.webp",
+    "bytes": 7242
+  },
+  {
+    "index": 29,
+    "name": "Softeon",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Softeon.svg",
+    "path": "assets/client-logos/client-29.svg",
+    "bytes": 4467
+  },
+  {
+    "index": 30,
+    "name": "Steltix",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Steltix.webp",
+    "path": "assets/client-logos/client-30.webp",
+    "bytes": 2722
+  },
+  {
+    "index": 31,
+    "name": "Stream Global",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Stream.webp",
+    "path": "assets/client-logos/client-31.webp",
+    "bytes": 6024
+  },
+  {
+    "index": 32,
+    "name": "Zinrelo",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/Zinrelo.webp",
+    "path": "assets/client-logos/client-32.webp",
+    "bytes": 2476
+  },
+  {
+    "index": 33,
+    "name": "whatfix",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/partner-1782973653822.svg",
+    "path": "assets/client-logos/client-33.svg",
+    "bytes": 2248
+  },
+  {
+    "index": 34,
+    "name": "manglamelectricals",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/partner-1782970568563.png",
+    "path": "assets/client-logos/client-34.png",
+    "bytes": 6746
+  },
+  {
+    "index": 35,
+    "name": "turbovent",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/partner-1782973840806.png",
+    "path": "assets/client-logos/client-35.png",
+    "bytes": 2967
+  },
+  {
+    "index": 36,
+    "name": "Parasakti Group",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/partner-1782970527444.png",
+    "path": "assets/client-logos/client-36.png",
+    "bytes": 17122
+  },
+  {
+    "index": 37,
+    "name": "CriticalRiver",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/partner-1782973570864.png",
+    "path": "assets/client-logos/client-37.png",
+    "bytes": 6788
+  },
+  {
+    "index": 38,
+    "name": "Continental Coffee",
+    "source": "https://emphorasoft.com/emphora_web/assets/Emphorasoft/Logos/partner-1782970485263.png",
+    "path": "assets/client-logos/client-38.png",
+    "bytes": 16816
+  }
+]
