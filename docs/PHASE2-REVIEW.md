@@ -1,0 +1,2 @@
+# Phase 2 editorial review
+Candidate branch only. Homepage hero markup preserved. Homepage below hero: customer proof feature, practice rows, product editorial list and publication listing. Twelve Oracle practices: removed redundant first-generation summary cards; introduced distinct implementation scenarios and on-page navigation. Other page-level compositions, verified photography, deeper content and human editorial/visual review remain open. Do not promote before acceptance. No invented customer outcomes.

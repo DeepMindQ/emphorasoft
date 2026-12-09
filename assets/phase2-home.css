@@ -1,0 +1,40 @@
+/* Phase 2 homepage review: editorial contrast, clear reading order, no change to hero. */
+main .phase2-home{--e-ink:#142f3c;--e-muted:#425c68;--e-line:#cadadf}
+main .phase2-home .e11-section{padding-block:clamp(48px,6vw,90px)}
+main .phase2-home .e11-head{grid-template-columns:1.15fr .85fr;gap:38px;margin-bottom:32px}
+main .phase2-home .e11-head small,main .phase2-home .e11-label{letter-spacing:.08em;font-size:11px}
+main .phase2-home h2{font-weight:600;letter-spacing:-.045em;max-width:22ch;line-height:1.08}
+main .phase2-home .e11-head p{font-size:17px;line-height:1.75;max-width:58ch}
+main .phase2-home .e11-trust{padding:54px 0 62px;border-bottom:0}
+main .phase2-home .e11-trust-head{align-items:start}
+main .phase2-home .e11-trust-head h2{font-size:clamp(2.1rem,3.4vw,3.5rem);max-width:none}
+main .phase2-home .e11-logos{background:white;border-top:1px solid #d5e2e6;border-bottom:1px solid #d5e2e6}
+main .phase2-home .e11-logos>div{border-right:1px solid #e7eef0;padding:19px;min-height:112px}
+main .phase2-home .e11-logos>div:nth-child(6n){border-right:none}
+main .phase2-home .e11-proof-story{background:#0f3040;color:white;border:0;padding:clamp(23px,4vw,45px);grid-template-columns:minmax(160px,.55fr) minmax(0,1.45fr);gap:clamp(22px,4vw,55px)}
+main .phase2-home .e11-proof-brand{min-height:150px;background:#fff;padding:22px}
+main .phase2-home .e11-proof-brand img{width:180px;max-width:100%;height:auto;max-height:90px}
+main .phase2-home .e11-proof-story .e11-label,main .phase2-home .e11-proof-story .e11-link{color:#a5e8f4}
+main .phase2-home .e11-proof-story p{color:#d0e4ec;max-width:75ch}
+main .phase2-home .e11-practice-grid{display:block;background:transparent;border:0}
+main .phase2-home .e11-practice-grid article{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;padding:28px 0;background:transparent;border-top:1px solid #56717f}
+main .phase2-home .e11-practice-intro{min-height:0;border:0}
+main .phase2-home .e11-practice-intro h3{font-size:clamp(1.6rem,2.6vw,2.6rem);line-height:1.1}
+main .phase2-home .e11-practice-grid a{padding:12px 0;font-size:16px}
+main .phase2-home .e11-product-grid{display:block;border:0;background:transparent}
+main .phase2-home .e11-product-grid a{display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,1fr) auto;gap:16px;align-items:center;padding:21px 0;border-top:1px solid #bacdd4;background:transparent}
+main .phase2-home .e11-product-grid a h3{font-size:21px;margin:0}
+main .phase2-home .e11-product-grid a p{margin:0}
+main .phase2-home .e11-product-grid a span{margin:0}
+main .phase2-home .e11-product-grid a:hover{background:#e6eff0}
+main .phase2-home .e11-industries{gap:0 48px}
+main .phase2-home .e11-industries h3{font-size:1.45rem;font-weight:600}
+main .phase2-home .ki-home{background:white;border-block:1px solid #cddce2}
+main .phase2-home .ki-home .ki-list{display:block}
+main .phase2-home .ki-home .ki-list article{display:grid;grid-template-columns:minmax(110px,.5fr) minmax(0,1fr) minmax(0,1.25fr) auto;gap:22px;align-items:center;border:0;border-top:1px solid #ccdce2;padding:23px 0}
+main .phase2-home .ki-home .ki-list h3{font-size:21px;line-height:1.24}
+main .phase2-home .ki-home .ki-list p{font-size:15px;line-height:1.6}
+main .phase2-home .ki-home .ki-list a{margin:0;padding:8px 0;max-width:120px}
+main .phase2-home .e11-global{background:#102b39}
+@media(max-width:1100px){main .phase2-home .e11-head{grid-template-columns:1fr;gap:14px}main .phase2-home .ki-home .ki-list article{grid-template-columns:130px minmax(0,1fr);gap:12px 22px}main .phase2-home .ki-home .ki-list article p,main .phase2-home .ki-home .ki-list article a{grid-column:2}main .phase2-home .ki-home .ki-list article a{max-width:none}main .phase2-home .e11-product-grid a{grid-template-columns:80px minmax(0,1fr) auto}main .phase2-home .e11-product-grid a p{grid-column:2}main .phase2-home .e11-product-grid a span{grid-column:3;grid-row:1 / span 2}}
+@media(max-width:600px){main .phase2-home .e11-proof-story,main .phase2-home .e11-practice-grid article{grid-template-columns:1fr;gap:16px}main .phase2-home .e11-proof-brand{min-height:100px}main .phase2-home .e11-product-grid a{grid-template-columns:1fr auto;gap:5px 12px}main .phase2-home .e11-product-grid a small{grid-column:1/-1}main .phase2-home .e11-product-grid a p{grid-column:1}main .phase2-home .e11-product-grid a span{grid-column:2;grid-row:2 / span 2}main .phase2-home .ki-home .ki-list article{display:block;padding:20px 0}main .phase2-home .ki-home .ki-list article>*{margin:8px 0}main .phase2-home .ki-home .ki-list article a{display:inline-block;min-height:44px}main .phase2-home .e11-logos>div{min-height:85px;padding:12px}main .phase2-home .e11-trust{padding:35px 0}}
