@@ -1,0 +1,61 @@
+{
+  "purpose": "Technical research ledger; not included in site navigation. These sources inform original EmphoraSoft editorial copy, not copied product documentation. Public repository, not confidential. Product details and new capability claims require SME review before production.",
+  "sourceSite": [
+    "https://emphorasoft.com/",
+    "https://emphorasoft.com/netsuite-consulting",
+    "https://emphorasoft.com/netsuite-implementation",
+    "https://emphorasoft.com/netsuite-integration"
+  ],
+  "practiceSources": {
+    "netsuite": [
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N131139.html",
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_4347514288.html"
+    ],
+    "fusion-erp": [
+      "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/index.html",
+      "https://docs.oracle.com/en/cloud/saas/financials/25d/faigl/ledgers-and-subledgers.html",
+      "https://docs.oracle.com/en/cloud/saas/financials/26d/api.html",
+      "https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-external-data-integration-services-for-importing.html"
+    ],
+    "epm": [
+      "https://docs.oracle.com/en/cloud/saas/planning-budgeting-cloud/pfusa/index.html",
+      "https://docs.oracle.com/en/cloud/saas/financial-consolidation-cloud/agfcc/"
+    ],
+    "hcm": [
+      "https://docs.oracle.com/en/cloud/saas/human-resources/faigh/overview-of-global-human-resources.html",
+      "https://docs.oracle.com/en/cloud/saas/human-resources/fawhr/overview-of-using-global-human-resources.html"
+    ],
+    "scm": [
+      "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/25d/faips/scp-about-oracle-fusion-cloud-supply-chain-planning.html",
+      "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26d/fauco/overview-of-supply-orchestration.html"
+    ],
+    "cx": [
+      "https://docs.oracle.com/en/cloud/saas/sales/implement.html",
+      "https://docs.oracle.com/en/cloud/saas/sales/use.html"
+    ],
+    "integration": [
+      "https://docs.oracle.com/en/cloud/paas/application-integration/integrations-user/business-identifiers-tracking-fields-messages.html",
+      "https://docs.oracle.com/en/cloud/paas/application-integration/integrations-user/add-global-faults-orchestrated-integrations.html"
+    ],
+    "database": [
+      "https://docs.oracle.com/en/database/oracle/oracle-database/26/nfcoa/select_ai.html",
+      "https://docs.oracle.com/en-us/iaas/Content/General/oci-db-ai-functionality-reference.htm"
+    ],
+    "oci": [
+      "https://docs.oracle.com/en-us/iaas/Content/cloud-adoption-framework/oci-core-landing-zone.htm",
+      "https://docs.oracle.com/en/solutions/oci-best-practices/simplify-provisioning-oci-landing-zones1.html"
+    ],
+    "ai": [
+      "https://docs.oracle.com/en/cloud/saas/fusion-ai/26d/aiaas/key-capabilities.html",
+      "https://docs.oracle.com/en/cloud/saas/fusion-ai/26d/aiaas/get-started.html"
+    ],
+    "analytics": [
+      "https://docs.oracle.com/en/cloud/paas/analytics-cloud/acmdg/semantic-models-architecture.html",
+      "https://docs.oracle.com/en/cloud/paas/analytics-cloud/acmdg/index.html"
+    ],
+    "legacy": [
+      "https://docs.oracle.com/en/solutions/deploy-ebusiness-suite-oci/index.html",
+      "https://docs.oracle.com/en/solutions/oci-ebs-data-retention/index.html"
+    ]
+  }
+}
