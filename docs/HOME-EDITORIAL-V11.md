@@ -1,0 +1,2 @@
+# Homepage editorial refinement
+Hero HTML preserved byte-for-byte and existing hero CSS/JS untouched. Below-hero content redesigned: 39 original logo assets, customer proof, dynamic contextual diagrams, Oracle portfolio, working productivity model, human-reviewed agent simulation, products and services, industries, editorial insights, global presence and conversion. 176 local references validated; duplicate IDs absent. Existing inner pages and footer unchanged. No new customer claims; model outputs illustrative. Browser and visual acceptance pending.
