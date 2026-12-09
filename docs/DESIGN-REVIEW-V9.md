@@ -1,0 +1,2 @@
+# V9 design review
+Separate branch; main intentionally unchanged. New homepage uses a light editorial split composition, original brand and 39 original logo assets, outcome-led interactive navigation and all existing inner-page destinations. Illustrative external photographs must pass browser loading checks. Browser evidence is captured by CI; user visual acceptance remains required. Existing 51 inner pages are unchanged.

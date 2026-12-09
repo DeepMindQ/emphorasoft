@@ -1,0 +1,33 @@
+name: Visual design review V9
+on:
+  push:
+    branches: [design-review-v9]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node tools/review-v9.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: visual-review-v9
+          path: review-output/
+      - name: Store visual evidence on review branch
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add review-output
+          git diff --cached --quiet && exit 0
+          git commit -m "Record V9 browser visual evidence"
+          git push origin HEAD:design-review-v9
