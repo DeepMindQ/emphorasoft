@@ -1,0 +1,2 @@
+# Responsive remediation V19
+Shared base styles cover homepage and inner pages. New responsive layer also loaded last on homepage; inner pages will be migrated in batches. Tablet navigation switches at 1100px, local technical overflow is preserved, and mobile controls have larger targets. Homepage hero HTML unchanged; responsive presentation improved. Simplified marketing headings. Browser acceptance pending.
