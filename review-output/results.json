@@ -1,0 +1,26 @@
+[
+  {
+    "name": "desktop",
+    "hero": {
+      "loaded": true,
+      "width": 1800
+    },
+    "overflow": false,
+    "menu": true,
+    "theme": "Cloud, integration & data",
+    "visible": 39,
+    "errors": []
+  },
+  {
+    "name": "mobile",
+    "hero": {
+      "loaded": true,
+      "width": 1800
+    },
+    "overflow": false,
+    "menu": true,
+    "theme": "Cloud, integration & data",
+    "visible": 39,
+    "errors": []
+  }
+]
