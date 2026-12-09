@@ -1,0 +1,14 @@
+import { chromium } from "playwright";
+import fs from "node:fs/promises";
+const inv=JSON.parse(await fs.readFile("docs/original-site-inventory.json","utf8"));
+const normal=s=>String(s??"").toLowerCase().replace(/logo|clientele|customer|partner/g,"").replace(/[^a-z0-9]/g,"");
+const allowed=u=>{try{const x=new URL(u);return x.protocol==="https:"&&["emphorasoft.com","www.emphorasoft.com"].includes(x.hostname)}catch{return false}};
+const sources=["https://emphorasoft.com/our-partners/","https://emphorasoft.com/netsuite-erp-solutions","https://emphorasoft.com/"];
+const browser=await chromium.launch({headless:true});const page=await browser.newPage();const found=new Map();const report={sources:[],recovered:[],missing:[]};
+await fs.mkdir("assets/client-logos",{recursive:true});
+for(const url of sources){try{await page.goto(url,{waitUntil:"domcontentloaded",timeout:45000});await page.waitForTimeout(4000);await page.evaluate(async()=>{for(let i=0;i<document.body.scrollHeight;i+=650){window.scrollTo(0,i);await new Promise(r=>setTimeout(r,100))}});await page.waitForTimeout(1500);
+const rows=await page.locator("img").evaluateAll(imgs=>imgs.map(x=>({alt:x.alt,title:x.title,url:x.currentSrc||x.src,src:x.getAttribute("src")})));report.sources.push({url,images:rows.map(({alt,title,url})=>({alt,title,url}))});
+for(const x of rows){if(!allowed(x.url))continue;const a=normal(x.alt),t=normal(x.title);const b=normal(new URL(x.url).pathname.split("/").pop().replace(/\.[^.]+$/,""));const i=inv.names.findIndex(n=>[a,t,b].includes(normal(n)));if(i>=0&&!found.has(i))found.set(i,x.url)}
+}catch(error){report.sources.push({url,error:String(error)})}}
+for(const [index,url] of found){try{const res=await page.request.get(url,{timeout:15000,maxRedirects:2});if(!res.ok()||!allowed(res.url()))continue;const mime=(res.headers()["content-type"]||"").split(";")[0].trim();const ext=({"image/png":"png","image/jpeg":"jpg","image/webp":"webp","image/svg+xml":"svg","image/gif":"gif","image/avif":"avif"})[mime];if(!ext)continue;const b=await res.body();if(b.length<50||b.length>2000000)continue;if(ext==="svg"&&/<script|onload\s*=|<foreignObject/i.test(b.toString()))continue;const path="assets/client-logos/client-"+index+"."+ext;await fs.writeFile(path,b);report.recovered.push({index,name:inv.names[index],source:url,path,bytes:b.length})}catch(error){console.error(index,String(error))}}
+await browser.close();report.missing=inv.names.filter((_,i)=>!report.recovered.some(x=>x.index===i));await fs.writeFile("assets/client-logos/manifest.json",JSON.stringify(report.recovered,null,2));await fs.writeFile("docs/artwork-recovery.json",JSON.stringify(report,null,2));console.log("Recovered",report.recovered.length,"of",inv.names.length);

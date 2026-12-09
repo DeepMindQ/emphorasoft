@@ -1,0 +1,35 @@
+name: Recover original corporate artwork
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/recover-corporate-assets.yml", "tools/recover-corporate-assets.mjs"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node tools/recover-corporate-assets.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-artwork-recovery
+          path: |
+            assets/client-logos/
+            docs/artwork-recovery.json
+      - name: Publish recovered artwork to a separate review branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/client-logos docs/artwork-recovery.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Recover verified original corporate client logo artwork"
+          git push origin HEAD:refs/heads/original-artwork-review
