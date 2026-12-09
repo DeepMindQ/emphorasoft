@@ -1,2 +1,2 @@
-# Technical depth upgrade
-First batch: 12 Oracle solution pages. Each includes a page-specific conceptual architecture, governance controls, implementation methodology, deliverables and three KPI definitions without invented values. Content and browser acceptance pending. Homepage and all routes preserved.
+# Technical depth upgrade V6
+All 51 existing inner pages expanded in four commits: 12 Oracle solutions, 6 products, 8 consulting services, 9 industries, 3 insight articles, 13 corporate/category pages. Each has a page-specific conceptual reference model, governance, delivery methodology, representative deliverables and three KPI definitions (153 in total), without invented values. Shared responsive stylesheet. Homepage unchanged. No new routes. Subject-matter review, visual and browser acceptance, detailed technical FAQs and deeper product-specific designs pending. Technical models are illustrative, not actual deployed customer architectures.
