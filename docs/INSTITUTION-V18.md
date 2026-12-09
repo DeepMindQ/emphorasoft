@@ -1,0 +1,2 @@
+# EmphoraSoft consulting knowledge institution
+Four original papers, seven-publication filterable library, research links from practice pages, homepage knowledge feature and search additions. Existing homepage hero unchanged. All new papers are consulting frameworks pending SME/editorial approval; no invented case metrics or practitioner credentials. Sources maintained in separate engineering ledger. Preview remains noindex; no production deployment. Browser acceptance pending.

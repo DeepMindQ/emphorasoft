@@ -1,0 +1,30 @@
+[
+  {
+    "paper": "finance-close-assurance",
+    "sources": [
+      "https://docs.oracle.com/en/cloud/saas/financials/25d/faugl/using-general-ledger.pdf"
+    ],
+    "review": "technical and client editorial review pending"
+  },
+  {
+    "paper": "cloud-foundation-decision",
+    "sources": [
+      "https://docs.oracle.com/en-us/iaas/Content/cloud-adoption-framework/oci-core-landing-zone.htm",
+      "https://docs.oracle.com/en-us/iaas/Content/cloud-adoption-framework/oci-landing-zones-overview.htm"
+    ],
+    "review": "technical and client editorial review pending"
+  },
+  {
+    "paper": "transaction-recovery-engineering",
+    "sources": [
+      "https://docs.oracle.com/en/cloud/paas/application-integration/integrations-user/add-global-faults-orchestrated-integrations.html",
+      "https://docs.oracle.com/en/cloud/paas/application-integration/integrations-user/business-identifiers-tracking-fields-messages.html"
+    ],
+    "review": "technical and client editorial review pending"
+  },
+  {
+    "paper": "transformation-value-realisation",
+    "sources": [],
+    "review": "technical and client editorial review pending"
+  }
+]
