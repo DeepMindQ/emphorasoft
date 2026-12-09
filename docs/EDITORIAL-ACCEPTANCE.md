@@ -1,0 +1,2 @@
+# Editorial visual upgrade
+V9 homepage browser checks passed desktop 1440 and mobile 390. Original logo, 39 client assets, tested navigation and selector interactions retained. Main promoted to e7e89c0. Shared inner.css refreshed for existing inner pages; Fusion ERP is first bespoke technical editorial dossier, with a distinct accounting-flow diagram and six technical workstreams grounded in Oracle documentation. New inner-page browser and visual acceptance pending. Other pages require their own subject-matter composition. No production-domain deployment.
