@@ -1,0 +1,40 @@
+name: Global design candidate assurance
+on:
+  push:
+    branches: [global-design-m01-m09]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: global-design-candidate
+  cancel-in-progress: true
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright @axe-core/playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Candidate structure
+        run: node tools/global-design-structure.mjs
+      - name: Functional and accessibility audit
+        if: always()
+        run: node tools/phase1-audit.mjs
+      - name: Full route regression
+        if: always()
+        run: node tools/responsive-browser.mjs
+      - name: Visual evidence
+        if: always()
+        run: node tools/device-visual.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-design-candidate-evidence
+          path: |
+            phase1-evidence/
+            responsive-review/
+            visual-review/
