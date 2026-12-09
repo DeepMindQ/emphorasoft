@@ -1,0 +1,2 @@
+# Visual engineering V7
+Homepage: larger cinematic hero, Oracle-first positioning, executive priority explorer and dedicated interactive lab pathways. Twelve solution pages: subject-specific visual models. Shared renderer contains 12 visual families; additional families will be assigned to further pages. All visual models are conceptual, the finance and maturity tools use transparent deterministic formulas, and the agent workflow is a simulation. No live Oracle or LLM connections. Browser acceptance pending.
