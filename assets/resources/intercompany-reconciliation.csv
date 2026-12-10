@@ -1,0 +1,2 @@
+record_reference,entity,counterparty,transaction_currency,source_amount,counterparty_amount,difference,accounting_period,exception_reason,owner,status,evidence
+EXAMPLE-001,Entity A,Entity B,USD,1000,950,50,Example period,Investigate mismatch,Controller,Open,Illustrative only

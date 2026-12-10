@@ -27,5 +27,26 @@
     ],
     "reviewDate": "2026-12-10",
     "status": "technical sources reviewed; customer SME acceptance pending; examples original and illustrative"
+  },
+  {
+    "paper": "netsuite-oneworld-intercompany",
+    "sourceUrls": [
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N1486393.html",
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N1502183.html",
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N1498385.html"
+    ],
+    "reviewDate": "2026-12-10",
+    "status": "Official Oracle documentation checked; proposed engineering framework; SME review pending"
+  },
+  {
+    "paper": "netsuite-suitescript-release-assurance",
+    "sourceUrls": [
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_N3350651.html",
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_164314457772.html",
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/subsect_0804042112.html",
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_4480364878.html"
+    ],
+    "reviewDate": "2026-12-10",
+    "status": "Official Oracle documentation checked; proposed engineering framework; SME review pending"
   }
 ]

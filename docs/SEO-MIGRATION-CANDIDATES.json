@@ -58,5 +58,11 @@
     "proposed": "/customer-stories/",
     "source": "Public search result observed 2026-12-10",
     "status": "candidate; verify equivalence, canonical host, backlinks, indexed URL and actual HTTP redirect before release"
+  },
+  {
+    "legacy": "/case-study/zinrelo",
+    "proposed": "/customer-stories/",
+    "source": "https://emphorasoft.com/case-study/zinrelo",
+    "status": "Preserve existing case-study URL or create equivalent detail page; do not redirect until content equivalence confirmed"
   }
 ]

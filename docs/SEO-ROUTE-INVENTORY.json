@@ -293,5 +293,15 @@
     "source": "insights/netsuite-order-fulfilment-controls/index.html",
     "proposedProductionPath": "/insights/netsuite-order-fulfilment-controls/",
     "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "insights/netsuite-oneworld-intercompany/index.html",
+    "proposedProductionPath": "/insights/netsuite-oneworld-intercompany/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "insights/netsuite-suitescript-release-assurance/index.html",
+    "proposedProductionPath": "/insights/netsuite-suitescript-release-assurance/",
+    "releaseStatus": "not approved; preview noindex"
   }
 ]

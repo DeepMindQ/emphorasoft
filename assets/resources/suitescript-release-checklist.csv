@@ -1,0 +1,7 @@
+test_id,scenario,expected_result,actual_result,owner,status,evidence
+SS-01,Representative user entry,Approved business rule applied,,,Not run,
+SS-02,Supported interface entry,Approved business rule applied,,,Not run,
+SS-03,Interrupted batch replay,No duplicate effects,,,Not run,
+SS-04,Restricted role,Unauthorised write blocked,,,Not run,
+SS-05,Representative volume,Within approved usage and duration,,,Not run,
+SS-06,Recovery rehearsal,Approved remediation verified,,,Not run,

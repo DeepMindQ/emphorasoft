@@ -1,0 +1,2 @@
+population,grain,source_count,target_count,source_value,target_value,currency_or_unit,exception,owner,status,evidence
+Example inventory,Item and location,50,40,,,units,10 unit difference,Inventory owner,Open,Illustrative only
