@@ -278,5 +278,20 @@
     "source": "solutions/scm/index.html",
     "proposedProductionPath": "/solutions/scm/",
     "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "insights/netsuite-integration-idempotency/index.html",
+    "proposedProductionPath": "/insights/netsuite-integration-idempotency/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "insights/netsuite-migration-reconciliation/index.html",
+    "proposedProductionPath": "/insights/netsuite-migration-reconciliation/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "insights/netsuite-order-fulfilment-controls/index.html",
+    "proposedProductionPath": "/insights/netsuite-order-fulfilment-controls/",
+    "releaseStatus": "not approved; preview noindex"
   }
 ]

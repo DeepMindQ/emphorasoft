@@ -1,0 +1,31 @@
+[
+  {
+    "paper": "netsuite-integration-idempotency",
+    "sourceUrls": [
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_0807093604.html",
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_156335203191.html"
+    ],
+    "reviewDate": "2026-12-10",
+    "status": "technical sources reviewed; customer SME acceptance pending; examples original and illustrative"
+  },
+  {
+    "paper": "netsuite-migration-reconciliation",
+    "sourceUrls": [
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_N343158.html",
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N1441761.html",
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_N3924743.html"
+    ],
+    "reviewDate": "2026-12-10",
+    "status": "technical sources reviewed; customer SME acceptance pending; examples original and illustrative"
+  },
+  {
+    "paper": "netsuite-order-fulfilment-controls",
+    "sourceUrls": [
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N1216500.html",
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_156424975823.html",
+      "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1515696627.html"
+    ],
+    "reviewDate": "2026-12-10",
+    "status": "technical sources reviewed; customer SME acceptance pending; examples original and illustrative"
+  }
+]
