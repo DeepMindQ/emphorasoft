@@ -1,0 +1,2 @@
+# V28 database resilience
+Independent manual conceptual redo replication, controlled failover and isolated backup recovery scenarios. Explicit role transitions, no promotion before illustrative approval, no real database operations. Existing lineage explorer retained. Browser tests cover all three scenarios.
