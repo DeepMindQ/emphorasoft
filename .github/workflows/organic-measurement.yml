@@ -1,0 +1,19 @@
+name: Organic measurement assurance
+on:
+  push:
+    branches: [global-design-m01-m09]
+    paths:
+      - 'tools/organic-performance.mjs'
+      - '.github/workflows/organic-measurement.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tools/organic-performance.mjs --test
