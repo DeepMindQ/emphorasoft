@@ -1,0 +1,21 @@
+Route,Primary query hypothesis,Intent,Search volume,Ranking baseline,Status
+solutions/netsuite/index.html,Oracle NetSuite consulting,Commercial,Unmeasured,Unmeasured,Proposed ownership
+services/implementation/index.html,NetSuite implementation services,Commercial,Unmeasured,Unmeasured,Proposed ownership
+services/consulting/index.html,NetSuite consulting services,Commercial,Unmeasured,Unmeasured,Proposed ownership
+services/integration/index.html,NetSuite integration services,Commercial,Unmeasured,Unmeasured,Proposed ownership
+services/managed-services/index.html,NetSuite managed services,Commercial,Unmeasured,Unmeasured,Proposed ownership
+services/customisation/index.html,NetSuite customisation services,Commercial,Unmeasured,Unmeasured,Proposed ownership
+services/licensing/index.html,NetSuite licensing consulting,Commercial,Unmeasured,Unmeasured,Proposed ownership
+services/administration/index.html,NetSuite administration services,Commercial,Unmeasured,Unmeasured,Proposed ownership
+services/suitecommerce/index.html,SuiteCommerce consulting,Commercial,Unmeasured,Unmeasured,Proposed ownership
+insights/erp-selection/index.html,NetSuite vs Fusion ERP,Comparison,Unmeasured,Unmeasured,Proposed ownership
+executive-studio/index.html,ERP ROI calculator,Decision support,Unmeasured,Unmeasured,Proposed ownership
+solutions/fusion-erp/index.html,Oracle Fusion ERP consulting,Commercial,Unmeasured,Unmeasured,Proposed ownership
+solutions/oci/index.html,Oracle cloud infrastructure consulting,Commercial,Unmeasured,Unmeasured,Proposed ownership
+solutions/ai/index.html,Oracle AI consulting,Commercial,Unmeasured,Unmeasured,Proposed ownership
+solutions/hcm/index.html,Oracle Fusion HCM consulting,Commercial,Unmeasured,Unmeasured,Proposed ownership
+solutions/scm/index.html,Oracle Fusion SCM consulting,Commercial,Unmeasured,Unmeasured,Proposed ownership
+solutions/epm/index.html,Oracle Cloud EPM consulting,Commercial,Unmeasured,Unmeasured,Proposed ownership
+solutions/database/index.html,Oracle database consulting,Commercial,Unmeasured,Unmeasured,Proposed ownership
+solutions/integration/index.html,Oracle Integration Cloud consulting,Commercial,Unmeasured,Unmeasured,Proposed ownership
+solutions/analytics/index.html,Oracle analytics consulting,Commercial,Unmeasured,Unmeasured,Proposed ownership
