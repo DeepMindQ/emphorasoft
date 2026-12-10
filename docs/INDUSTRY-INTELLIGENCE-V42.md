@@ -1,0 +1,2 @@
+# V42 industry economics
+Nine sector presets explicitly illustrative, not empirical benchmarks. Five-year net benefit and two-variable sensitivity matrix. Sector pages link to preselected simulator and context-aware enquiry. No discounting, tax, inflation or ramp-up in this model; separate investment lab handles NPV. New functional assertions. Industry keyword targets are hypotheses, not measured demand. CI pending.
