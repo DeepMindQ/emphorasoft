@@ -1,0 +1,2 @@
+# V47 saved financial outcomes and executive report
+Compare saved investment scenarios using NPV, ROI, nominal TCO and interpolated simple payback. Invalid/legacy assumptions are identified rather than silently zero-filled. Report starts with a financial executive summary and annual net cash-flow schedule. Existing V45 stress test and V46 detailed TCO retained. Added saved scenario regression assertion. No remote persistence, automatic transmission or production domain changes. CI pending.
