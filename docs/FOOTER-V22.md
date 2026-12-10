@@ -1,0 +1,2 @@
+# Corporate footer v22
+Five layers: consultation, published locations, directory, corporate contacts, legal. All links static, no newsletter backend, mobile disclosure navigation. Existing main page content and noindex preserved. Footer-only candidate based on main. Browser tests at six widths on three routes; physical-device and visual stakeholder review still required. Production domain unchanged.

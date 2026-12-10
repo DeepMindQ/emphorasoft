@@ -1,0 +1,1 @@
+(()=>{const query=matchMedia('(max-width:700px)');function sync(){document.querySelectorAll('footer.cf-next .cf-group').forEach(d=>d.open=!query.matches)}sync();query.addEventListener('change',sync)})();
