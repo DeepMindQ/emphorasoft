@@ -77,3 +77,76 @@
 .gf-main .pr-case{background:var(--gf-paper)}
 @media(max-width:1100px){.gf-main .gf-introduction h1{font-size:clamp(2.45rem,4.6vw,3.7rem)}.gf-main .gf-ns-hero,.gf-main .gf-fin-hero{gap:24px}.gf-main .gf-ns-explorer,.gf-main .gf-ledger{padding:18px}.gf-main .gf-note-head{grid-template-columns:1fr;gap:12px}.gf-main .gf-fin-register article{grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);gap:15px}.gf-main .gf-fin-evidence{grid-column:2}.gf-main .gf-evidence-list article{grid-template-columns:30px minmax(0,1fr);gap:15px}.gf-main .gf-evidence-list aside{grid-column:2}}
 @media(max-width:700px){.gf-main .gf-hero{padding:18px 0 30px}.gf-main .gf-crumb{margin-bottom:22px;font-size:12px}.gf-main .gf-ns-hero,.gf-main .gf-fin-hero{grid-template-columns:1fr;gap:24px}.gf-main .gf-introduction h1{font-size:clamp(2.3rem,8vw,3rem);margin-bottom:17px}.gf-main .gf-introduction>p:not(.gf-kicker){font-size:16px;line-height:1.65;margin-bottom:18px}.gf-main .gf-ns-path{grid-template-columns:1fr 1fr;margin-top:25px}.gf-main .gf-ns-path div{padding:12px;border-bottom:1px solid var(--gf-line)}.gf-main .gf-ns-path div:last-child{grid-column:1/-1}.gf-main .gf-index .shell{gap:0 16px}.gf-main .gf-index span{width:100%;padding:6px 0}.gf-main .gf-index a{min-height:44px;display:flex;align-items:center;font-size:13px}.gf-main .gf-ledger-inputs div{font-size:12px;padding:10px 6px}.gf-main .gf-ledger-inputs small{font-size:11px}.gf-main .gf-fin-register article{grid-template-columns:1fr;gap:10px;padding:18px}.gf-main .gf-fin-evidence{grid-column:1}.gf-main .gf-evidence-list article{grid-template-columns:25px 1fr;gap:10px}.gf-main .gf-evidence-list h3,.gf-main .gf-fin-register h3{font-size:21px}.gf-main .gf-evidence-list p,.gf-main .gf-fin-register p{font-size:15px}.gf-main .v7-swim{display:none}.gf-main .gf-mobile-lanes{display:grid;list-style:none;gap:1px;background:#64818f;padding:0;margin:0}.gf-main .gf-mobile-lanes li{background:#163949;display:grid;padding:13px;gap:4px}.gf-main .gf-mobile-lanes small{color:#b6e7f2;font-size:12px}.gf-main .gf-mobile-lanes b{color:white;font-size:16px}.gf-main .gf-mobile-lanes span{color:#d3e7ee;font-size:13px}.gf-main .gf-fieldnotes{padding-block:38px}}
+
+/* M05 OCI — wide technical topology, with native responsive control nodes. */
+.gf-main .gf-cloud-hero{background:#0d2635;color:white;padding:28px 0 50px}
+.gf-main .gf-cloud-hero .gf-crumb,.gf-main .gf-cloud-intro p:not(.gf-kicker){color:#cce0e9}
+.gf-main .gf-cloud-hero .gf-kicker{color:#a8e7f6}
+.gf-main .gf-cloud-intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px;align-items:end;margin-bottom:36px}
+.gf-main .gf-cloud-intro h1,.gf-main .gf-ai-intro h1{font-family:var(--gf-serif);font-size:clamp(2.6rem,4.9vw,5rem);line-height:1.07;font-weight:400;letter-spacing:-.045em;margin:0;max-width:20ch}
+.gf-main .gf-cloud-intro p:not(.gf-kicker),.gf-main .gf-ai-intro p:not(.gf-kicker){font-size:17px;line-height:1.7;margin:0 0 21px}
+.gf-main .gf-cloud-hero .gf-cta{background:#9ee3f4;color:#092b37;border-color:#9ee3f4}
+.gf-main .gf-topology{border:1px solid #4d6e7e;background:#133344;padding:clamp(16px,3vw,30px)}
+.gf-main .gf-top-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:20px}
+.gf-main .gf-top-head small,.gf-main .gf-top-head>span,.gf-main .gf-top-inspect small{font-size:12px;color:#b3dfe9}
+.gf-main .gf-top-head h2{font-size:clamp(1.5rem,2.7vw,2.3rem);font-weight:600;margin:6px 0 0}
+.gf-main .gf-top-boundary{border:1px dashed #739aa8;padding:18px}
+.gf-main .gf-top-boundary-label{font-size:12px;color:#bfe4ee;margin-bottom:16px}
+.gf-main .gf-top-entry{display:grid;grid-template-columns:1fr 24px minmax(0,1.4fr) 24px 1fr;align-items:center;gap:10px}
+.gf-main .gf-top-entry>span:not(.gf-top-arrow){background:#234555;padding:14px;text-align:center;font-size:14px}
+.gf-main .gf-top-arrow,.gf-main .gf-top-connector{color:#91dbe9;text-align:center;font-size:20px}
+.gf-main .gf-top-connector{margin:8px 0}
+.gf-main .gf-top-spokes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gf-main .gf-topology button{background:#204556;border:1px solid #7494a2;padding:16px;color:#fff;text-align:left;display:grid;gap:7px;min-height:100px;min-width:0;cursor:pointer}
+.gf-main .gf-topology button[aria-pressed=true]{border:2px solid #a8edfa;background:#285668;padding:15px}
+.gf-main .gf-topology button b{font-size:19px;line-height:1.25}
+.gf-main .gf-topology button :is(small,span){font-size:12px;color:#d0e8ef}
+.gf-main .gf-top-inspect{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;background:#f2f5f3;color:#173441;padding:22px;margin-top:20px}
+.gf-main .gf-top-inspect small{color:#00576b;font-weight:650}
+.gf-main .gf-top-inspect h3{font-size:21px;margin:8px 0}
+.gf-main .gf-top-inspect p{font-size:14px;line-height:1.65;margin:8px 0 0;color:#314e5a}
+.gf-main .gf-lab-note{font-size:12px;line-height:1.6;margin:14px 0 0;color:#cce0e9}
+.gf-main .gf-cloud-evidence,.gf-main .gf-ai-evidence{padding:clamp(40px,6vw,80px) 0;background:#f6f5f0}
+.gf-main :is(.gf-cloud-evidence,.gf-ai-evidence,.gf-ai-lab) h2{font-family:var(--gf-serif);font-weight:400;font-size:clamp(2rem,3.8vw,3.5rem);line-height:1.1;letter-spacing:-.04em;margin:0 0 28px;max-width:28ch}
+.gf-main .gf-cloud-register article{display:grid;grid-template-columns:40px minmax(0,1.4fr) minmax(0,.8fr);gap:22px;padding:25px 0;border-top:1px solid #b9cbd1}
+.gf-main .gf-cloud-register article>span{color:#006179;font-size:14px;font-weight:650}
+.gf-main .gf-cloud-register h3,.gf-main .gf-ai-evalgrid h3{font-size:23px;margin:0 0 10px}
+.gf-main .gf-cloud-register p,.gf-main .gf-ai-evalgrid p{font-size:16px;line-height:1.75;color:#415b66;margin:0}
+.gf-main .gf-cloud-register aside{border-left:3px solid #00738a;padding:0 0 0 17px}
+.gf-main .gf-cloud-register aside strong,.gf-main .gf-ai-evalgrid strong{font-size:12px;color:#006179;display:block;margin-bottom:9px}
+.gf-main .gf-cloud-register aside p,.gf-main .gf-ai-evalgrid article>div p{font-size:14px}
+/* M06 Oracle AI — editorial premise and a separate policy evaluation console. */
+.gf-main .gf-ai-hero{background:#f6f5f0;padding:26px 0 50px}
+.gf-main .gf-ai-intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:44px;align-items:end}
+.gf-main .gf-ai-intro h1{margin-bottom:22px}
+.gf-main .gf-ai-intro p:not(.gf-kicker){color:#415b66}
+.gf-main .gf-ai-policy{border-left:4px solid #00738a;background:white;padding:30px}
+.gf-main .gf-ai-policy>small{font-size:12px;font-weight:700;color:#006179}
+.gf-main .gf-ai-policy h2{font-family:var(--gf-serif);font-weight:400;font-size:clamp(1.9rem,3.2vw,3rem);line-height:1.12;letter-spacing:-.035em;margin:12px 0}
+.gf-main .gf-ai-rail{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#cbd9de}
+.gf-main .gf-ai-rail span{background:#edf4f4;padding:12px;color:#21414d;font-size:13px;font-weight:650}
+.gf-main .gf-ai-lab{padding:clamp(40px,6vw,80px) 0;background:#fff}
+.gf-main .gf-ai-labhead{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:end;margin-bottom:25px}
+.gf-main .gf-ai-labhead h2{margin-bottom:0}
+.gf-main .gf-ai-labhead>p{font-size:16px;color:#415b66;line-height:1.7}
+.gf-main .gf-ai-console{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);border:1px solid #b9cbd1}
+.gf-main .gf-ai-console form{padding:clamp(18px,3vw,32px);background:#f6f5f0}
+.gf-main .gf-ai-console label,.gf-main .gf-ai-console legend{font-size:14px;color:#234552;font-weight:650}
+.gf-main .gf-ai-console select{display:block;width:100%;min-height:44px;margin:9px 0 20px;padding:10px;border:1px solid #75919d;background:white;color:#173441;font-size:16px}
+.gf-main .gf-ai-console fieldset{border:0;margin:0 0 20px;padding:0}
+.gf-main .gf-ai-console fieldset label{display:flex;align-items:center;gap:10px;min-height:46px;font-size:15px;font-weight:500;border-bottom:1px solid #d3e0e4;padding:10px 0}
+.gf-main .gf-ai-console input[type=checkbox]{width:20px;height:20px;accent-color:#00677e;flex:none}
+.gf-main .gf-reset{background:transparent;border:0;color:#006179;text-decoration:underline;padding:12px;min-height:44px;font-size:14px;font-weight:650}
+.gf-main .gf-ai-result{background:#102c3b;color:#fff;padding:clamp(18px,3vw,32px)}
+.gf-main .gf-ai-result>small{font-size:12px;color:#b3e8f4}
+.gf-main .gf-ai-result h3{font-family:var(--gf-serif);font-weight:400;font-size:clamp(2rem,3.2vw,3.2rem);line-height:1.1;margin:14px 0}
+.gf-main .gf-ai-result>p{color:#d1e5ed;font-size:16px;line-height:1.65}
+.gf-main .gf-ai-checks{list-style:none;padding:0;margin:20px 0}
+.gf-main .gf-ai-checks li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #597b8a;padding:13px 0;font-size:14px}
+.gf-main .gf-ai-checks li span{color:#b6e8f3;text-align:right}
+.gf-main .gf-ai-result .gf-lab-note{font-size:12px}
+.gf-main .gf-ai-evalgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px 38px}
+.gf-main .gf-ai-evalgrid article{border-top:2px solid #00738a;padding-top:20px}
+.gf-main .gf-ai-evalgrid article>div{margin-top:18px;padding:16px;background:white}
+@media(max-width:1000px){.gf-main .gf-cloud-intro,.gf-main .gf-ai-intro{gap:25px}.gf-main .gf-cloud-intro h1,.gf-main .gf-ai-intro h1{font-size:clamp(2.35rem,4.6vw,3.7rem)}.gf-main .gf-topology button{padding:12px}.gf-main .gf-topology button[aria-pressed=true]{padding:11px}.gf-main .gf-topology button b{font-size:17px}.gf-main .gf-cloud-register article{grid-template-columns:30px minmax(0,1fr);gap:15px}.gf-main .gf-cloud-register aside{grid-column:2}}
+@media(max-width:700px){.gf-main .gf-cloud-hero,.gf-main .gf-ai-hero{padding:20px 0 30px}.gf-main .gf-cloud-intro,.gf-main .gf-ai-intro,.gf-main .gf-ai-labhead,.gf-main .gf-ai-console,.gf-main .gf-ai-evalgrid,.gf-main .gf-top-inspect{grid-template-columns:1fr;gap:18px}.gf-main .gf-cloud-intro h1,.gf-main .gf-ai-intro h1{font-size:clamp(2.25rem,8vw,3rem)}.gf-main .gf-cloud-intro p:not(.gf-kicker),.gf-main .gf-ai-intro p:not(.gf-kicker){font-size:16px}.gf-main .gf-top-head{align-items:start;flex-direction:column;gap:6px}.gf-main .gf-top-boundary{padding:10px}.gf-main .gf-top-entry{grid-template-columns:1fr;gap:5px}.gf-main .gf-top-arrow{transform:rotate(90deg);font-size:17px}.gf-main .gf-top-spokes{grid-template-columns:1fr;gap:7px}.gf-main .gf-topology button{min-height:72px}.gf-main .gf-top-inspect{padding:16px}.gf-main .gf-ai-policy{padding:18px}.gf-main .gf-ai-console{gap:0}.gf-main .gf-cloud-register article{grid-template-columns:25px 1fr;gap:10px}.gf-main .gf-cloud-register h3,.gf-main .gf-ai-evalgrid h3{font-size:21px}.gf-main .gf-cloud-register p,.gf-main .gf-ai-evalgrid p{font-size:15px}}
