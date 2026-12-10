@@ -1,0 +1,2 @@
+# V30 manufacturing and supply chain
+Additive 100-unit illustrative batch flow on SCM and manufacturing routes. Accepted and quarantined scenarios with quantity state; no live stock or orders. Browser assertions for both pages.

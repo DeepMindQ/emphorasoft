@@ -108,3 +108,6 @@ svg .motion26-actor rect{stroke:#a8f1ff;stroke-width:2.5;fill:#305d70}
 
 /* V29 financial journal and control evidence */
 .fin29-journal{margin-top:16px;border:1px solid #658795;padding:12px;min-width:0}.fin29-journal h4{color:#fff;font-size:14px;margin:0 0 8px}.fin29-journal table{width:100%;border-collapse:collapse;font-size:13px;color:#e8f5f8;table-layout:fixed}.fin29-journal th,.fin29-journal td{padding:8px 4px;border-bottom:1px solid #527384;text-align:right;overflow-wrap:anywhere}.fin29-journal th:first-child{text-align:left;width:48%}.fin29-totals{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-size:12px;color:#d1e3eb}.fin29-totals b{color:#fff}
+
+/* V30 batch quantities and quality gate */
+.supply30-nodes{grid-template-columns:repeat(4,minmax(0,1fr))}.supply30-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}.supply30-metrics>div{display:grid;gap:5px;padding:10px;border:1px solid #658795;background:#193c4d;min-width:0}.supply30-metrics small{font-size:11px;color:#d1e3eb;overflow-wrap:anywhere}.supply30-metrics strong{font-size:23px;color:#fff;font-variant-numeric:tabular-nums}.supply30 .supply30-status{margin:12px 0 0;color:#e8f5f8}@media(max-width:700px){.supply30-nodes,.supply30-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
