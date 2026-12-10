@@ -1,0 +1,2 @@
+# V25 viewport-aware playback
+Auto-play once on entering viewport for explanatory process diagrams; stop offscreen. Integration scenarios and AI approval remain explicit. Manual controls take priority. Progress and mobile control wrapping added. Reduced motion prevents autoplay. Existing V23 regression runs with manualFlow=1; new viewport assertion added. Bespoke cloud branching, replication and individual artwork remain separate work.

@@ -1,7 +1,7 @@
 name: Flow motion V23 assurance
 on:
   push:
-    branches: [motion-v23-review, global-design-m01-m09]
+    branches: [main, motion-v23-review, global-design-m01-m09]
     paths:
       - 'assets/corporate-footer.css'
       - 'assets/footer-v22.js'

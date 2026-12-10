@@ -80,3 +80,6 @@ svg .motion23-packet{fill:#fff;stroke:#007b99;stroke-width:2;pointer-events:none
 @media(prefers-reduced-motion:reduce){.motion23-stage{transition:none}.motion23-state-flash{animation:none}.motion23-token,svg .motion23-packet{display:none!important}}
 
 @media(max-width:700px){.gf-main .v7-swim+.motion23-controls{display:none}}
+
+/* V25: playback progress and responsive controls */
+.motion25-progress{appearance:none;display:block;flex:1 0 100%;width:100%;height:4px;border:0;border-radius:3px;overflow:hidden;background:#47616d;color:#9de1f2}.motion25-progress::-webkit-progress-bar{background:#47616d}.motion25-progress::-webkit-progress-value{background:#9de1f2}.motion25-progress::-moz-progress-bar{background:#9de1f2}.motion23-stage.motion23-current{animation:motion25-stage-in .65s ease-out both}@keyframes motion25-stage-in{from{box-shadow:inset 0 0 0 5px #48b6d066}to{box-shadow:inset 0 0 0 2px #48b6d033}}@media(max-width:480px){.motion23-controls{gap:6px;padding:8px}.motion23-controls button{flex:1 1 auto;padding-inline:8px}.motion23-controls .motion23-status{flex-basis:100%}.motion23-controls select{width:100%}}@media(prefers-reduced-motion:reduce){.motion23-stage.motion23-current{animation:none}}
