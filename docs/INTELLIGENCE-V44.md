@@ -1,0 +1,2 @@
+# V44 workspace and local scenarios
+Single active workspace, hash navigation, named localStorage scenarios (20 maximum), load/delete, investment assumption comparison, browser print summary with recalculation. No account, remote persistence or automatic transmission. Print uses browser dialog (including save as PDF where supported). Comparison currently compares assumptions, not independently recomputed outcomes. Browser acceptance pending.
