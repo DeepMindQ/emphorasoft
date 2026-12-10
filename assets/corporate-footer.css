@@ -48,3 +48,33 @@ footer.cf-next .cf-trademark{grid-column:1/-1;font-size:12px;color:#b6c9d3}
 @media(max-width:1000px){footer.cf-next .cf-directory{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}footer.cf-next .cf-connect{grid-template-columns:1fr 1.2fr;gap:25px}footer.cf-next .cf-follow{grid-column:1/-1}footer.cf-next .cf-footprint{gap:12px}footer.cf-next .cf-footprint>div+div{padding-left:12px}footer.cf-next .cf-invite-inner{gap:25px}}
 @media(max-width:700px){footer.cf-next .shell{width:calc(100% - 36px)}footer.cf-next .cf-invite-inner{grid-template-columns:1fr;gap:18px;padding-block:28px}footer.cf-next .cf-display{font-size:clamp(1.9rem,7vw,2.6rem)}footer.cf-next .cf-lead{font-size:15px}footer.cf-next .cf-actions{width:100%}footer.cf-next .cf-footprint{grid-template-columns:1fr 1fr;gap:15px 12px;padding:22px 0}footer.cf-next .cf-footprint>div+div{border:0;padding-left:0}footer.cf-next .cf-footprint>div{border-bottom:1px solid #344752;padding:0 0 10px}footer.cf-next .cf-directory{grid-template-columns:1fr;gap:0;padding:6px 0}footer.cf-next .cf-group{border-bottom:1px solid #344752}footer.cf-next .cf-group:last-child{border-bottom:0}footer.cf-next .cf-group summary{min-height:52px;padding:12px 0;margin:0}footer.cf-next .cf-links{padding-bottom:10px;grid-template-columns:1fr 1fr;gap:0 14px}footer.cf-next .cf-links a{min-height:44px;padding:9px 0;font-size:14px}footer.cf-next .cf-connect{grid-template-columns:1fr;gap:22px;padding:24px 0}footer.cf-next .cf-contact{border-block:1px solid #344752;padding:18px 0}footer.cf-next .cf-numbers a,footer.cf-next .cf-email,footer.cf-next .cf-story,footer.cf-next .cf-social a{min-height:44px;display:flex;align-items:center}footer.cf-next .cf-bottom{grid-template-columns:1fr;padding:18px 0;gap:9px}footer.cf-next .cf-legal{justify-content:flex-start}footer.cf-next .cf-legal a{min-height:44px;display:flex;align-items:center}}
 @media(max-width:360px){footer.cf-next .cf-numbers{grid-template-columns:1fr}footer.cf-next .cf-links{gap:0 9px}footer.cf-next .cf-links a{font-size:13px}}
+
+/* V23: exact black behind original black-backed corporate artwork. */
+footer.corporate-footer.cf-next,footer.cf-next .cf-invite,footer.cf-next .cf-connect,footer.cf-next .cf-brand,footer.cf-next .cf-brand>a{background:#000}
+footer.cf-next .cf-brand>a{display:inline-block;padding:0;border:0;box-shadow:none}
+footer.cf-next .cf-brand>a>img{width:190px;background:#000;display:block;border:0;box-shadow:none}
+footer.cf-next .cf-invite{border-bottom:1px solid #343434}
+footer.cf-next :is(.cf-footprint,.cf-directory,.cf-bottom){border-color:#343434}
+footer.cf-next .cf-display{color:#fff}
+footer.cf-next .cf-connect{align-items:center}
+@media(max-width:700px){footer.cf-next .cf-brand>a>img{width:165px}}
+/* Flow playback controls remain readable on both light and dark diagram surfaces. */
+.motion23-controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;background:#102b39;color:#e8f5f8;padding:10px 12px;border:1px solid #658795;margin:12px 0 0;max-width:100%;font:500 13px/1.45 system-ui,sans-serif;text-align:left}
+.motion23-controls button,.motion23-controls select{font:600 13px/1.3 system-ui,sans-serif;min-height:44px;padding:8px 12px;background:#e7f6f9;color:#13333f;border:1px solid #a0d2df;border-radius:3px;max-width:100%;cursor:pointer}
+.motion23-controls button:focus-visible,.motion23-controls select:focus-visible{outline:3px solid #ffcf88;outline-offset:2px}
+.motion23-controls button:disabled{opacity:.65;cursor:default}
+.motion23-controls .motion23-status{flex:1 1 190px;color:#e8f5f8;font-size:13px;overflow-wrap:anywhere}
+.motion23-stage{transition:outline-color .25s,box-shadow .25s,background-color .25s}
+.motion23-stage.motion23-current{outline:2px solid #48b6d0;outline-offset:-2px;box-shadow:inset 0 0 0 2px #48b6d033}
+.motion23-stage.motion23-complete{box-shadow:inset 0 -3px #31889b}
+.motion23-stage.motion23-current[data-motion-gate]{outline-color:#e3a74e}
+.motion23-token{position:absolute;left:0;top:0;width:10px;height:10px;border-radius:50%;background:#76e4f6;box-shadow:0 0 0 3px #00677e,0 0 12px #6cdaef;pointer-events:none;z-index:4;visibility:hidden}
+svg .motion23-svg-current rect{stroke:#a8f1ff;stroke-width:2.5}
+svg .motion23-svg-current path{stroke:#a8f1ff;stroke-width:3}
+svg .motion23-svg-complete path[marker-end]{stroke:#81b9c9}
+svg .motion23-packet{fill:#fff;stroke:#007b99;stroke-width:2;pointer-events:none}
+.motion23-gantt-active{outline:2px solid #9be8f6;outline-offset:1px}
+.motion23-gantt-past{opacity:.8}
+.motion23-state-flash{animation:motion23-confirm .85s ease both}
+@keyframes motion23-confirm{0%{box-shadow:inset 0 0 0 2px #80d8e8}100%{box-shadow:inset 0 0 0 2px transparent}}
+@media(prefers-reduced-motion:reduce){.motion23-stage{transition:none}.motion23-state-flash{animation:none}.motion23-token,svg .motion23-packet{display:none!important}}
