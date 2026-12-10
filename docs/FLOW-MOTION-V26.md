@@ -1,0 +1,2 @@
+# V26 integration packet animation
+Existing SVG routes retained. Direction follows actual path geometry; trails, message-type colours, inactive branch dimming and receiver highlight distinguish request, response, fault, review and illustrative authorised recovery. Scenario selection stays manual; no external action. Browser assertions added. Other flow families unchanged.

@@ -83,3 +83,19 @@ svg .motion23-packet{fill:#fff;stroke:#007b99;stroke-width:2;pointer-events:none
 
 /* V25: playback progress and responsive controls */
 .motion25-progress{appearance:none;display:block;flex:1 0 100%;width:100%;height:4px;border:0;border-radius:3px;overflow:hidden;background:#47616d;color:#9de1f2}.motion25-progress::-webkit-progress-bar{background:#47616d}.motion25-progress::-webkit-progress-value{background:#9de1f2}.motion25-progress::-moz-progress-bar{background:#9de1f2}.motion23-stage.motion23-current{animation:motion25-stage-in .65s ease-out both}@keyframes motion25-stage-in{from{box-shadow:inset 0 0 0 5px #48b6d066}to{box-shadow:inset 0 0 0 2px #48b6d033}}@media(max-width:480px){.motion23-controls{gap:6px;padding:8px}.motion23-controls button{flex:1 1 auto;padding-inline:8px}.motion23-controls .motion23-status{flex-basis:100%}.motion23-controls select{width:100%}}@media(prefers-reduced-motion:reduce){.motion23-stage.motion23-current{animation:none}}
+
+/* V26: directional packet trails, selected branch and receiver confirmation */
+.motion26-packet,.motion26-trail{pointer-events:none;fill:var(--packet,#9de1f2);stroke:#123441;stroke-width:1.5}
+.motion26-trail{opacity:.65}
+[data-packet-type=request],.motion26-request{--packet:#74e2fa}
+[data-packet-type=response],.motion26-response{--packet:#8fe6b3}
+[data-packet-type=fault],.motion26-fault{--packet:#ff9d91}
+[data-packet-type=review],.motion26-review{--packet:#ffd084}
+[data-packet-type=recovery],.motion26-recovery{--packet:#c9b7ff}
+svg .motion23-svg-current[class*="motion26-"] path{stroke:var(--packet,#a8f1ff);stroke-width:3}
+svg .motion26-muted{opacity:.36}
+svg .motion26-actor rect{stroke:#a8f1ff;stroke-width:2.5;fill:#305d70}
+.motion26-legend{display:flex;flex:1 0 100%;flex-wrap:wrap;gap:8px 14px;font-size:12px;color:#e8f5f8}
+.motion26-legend span{display:inline-flex;gap:6px;align-items:center}
+.motion26-legend span::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--packet)}
+@media(prefers-reduced-motion:reduce){svg .motion26-trail{display:none!important}}
