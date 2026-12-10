@@ -114,3 +114,6 @@ svg .motion26-actor rect{stroke:#a8f1ff;stroke-width:2.5;fill:#305d70}
 
 /* V31 enterprise dependencies */
 .enterprise31 h2{color:#fff;font-size:clamp(1.5rem,3vw,2.2rem);margin:0 0 10px}.enterprise31-nodes a{color:#b9e4ef;font-size:12px;text-decoration:underline;min-height:28px;display:inline-flex;align-items:center;gap:4px}.enterprise31-nodes .enterprise31-unused{background:#142c38;border-style:dashed}.enterprise31-evidence{margin-top:16px;padding:12px;border:1px solid #658795;color:#e8f5f8}.enterprise31-evidence p{margin:6px 0 0}.enterprise31-nodes a:focus-visible{outline:2px solid #a8f1ff;outline-offset:3px}
+
+/* V32 bespoke vector artwork */
+.arch32-section{padding-block:24px}.arch32-figure{margin:0 auto;max-width:900px}.arch32-figure img{display:block;width:100%;height:auto;border-radius:10px}.arch32-figure figcaption{font-size:13px;color:inherit;margin-top:9px;text-align:center}
