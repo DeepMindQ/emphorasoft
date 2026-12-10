@@ -1,0 +1,40 @@
+name: Footer release assurance
+on:
+  push:
+    branches: [footer-release-review]
+    paths:
+      - 'tools/rebuild-footer.mjs'
+      - 'tools/footer-browser.mjs'
+      - 'assets/footer-v22.js'
+      - 'assets/corporate-footer.css'
+      - '.github/workflows/footer-release.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tools/rebuild-footer.mjs
+      - run: npm install --no-save --package-lock=false playwright @axe-core/playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node tools/footer-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: footer-visual-evidence
+          path: footer-evidence/
+      - name: Commit accepted static footer on review branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u -- '*.html'
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate and browser-verify shared corporate footer on all routes"
+            git push origin HEAD:footer-release-review
+          fi
