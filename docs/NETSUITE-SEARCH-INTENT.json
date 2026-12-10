@@ -1,0 +1,82 @@
+[
+  {
+    "route": "index.html",
+    "title": "Oracle NetSuite Consulting & Oracle Services | EmphoraSoft",
+    "description": "Oracle NetSuite consulting, implementation, customisation, integration and managed services from EmphoraSoft.",
+    "primaryKeyword": "Oracle NetSuite consulting company",
+    "baseline": null,
+    "target": "top positions; not guaranteed"
+  },
+  {
+    "route": "solutions/netsuite/index.html",
+    "title": "Oracle NetSuite Consulting & Transformation | EmphoraSoft",
+    "description": "NetSuite consulting for finance, inventory, order management, integrations and operational assurance.",
+    "primaryKeyword": "Oracle NetSuite consulting",
+    "baseline": null,
+    "target": "top positions; not guaranteed"
+  },
+  {
+    "route": "products/netsuite-erp/index.html",
+    "title": "Oracle NetSuite ERP Capabilities & Implementation Fit | EmphoraSoft",
+    "description": "Evaluate NetSuite ERP for accounting, purchasing, order management, inventory and financial reporting.",
+    "primaryKeyword": "Oracle NetSuite ERP",
+    "baseline": null,
+    "target": "top positions; not guaranteed"
+  },
+  {
+    "route": "services/consulting/index.html",
+    "title": "Oracle NetSuite Consulting Services | EmphoraSoft",
+    "description": "Business process discovery, fit-gap analysis, architecture and ERP transformation planning.",
+    "primaryKeyword": "NetSuite consulting services",
+    "baseline": null,
+    "target": "top positions; not guaranteed"
+  },
+  {
+    "route": "services/implementation/index.html",
+    "title": "Oracle NetSuite Implementation Services | EmphoraSoft",
+    "description": "NetSuite implementation from discovery and configuration to migration, integration, testing and cutover.",
+    "primaryKeyword": "NetSuite implementation services",
+    "baseline": null,
+    "target": "top positions; not guaranteed"
+  },
+  {
+    "route": "services/integration/index.html",
+    "title": "Oracle NetSuite Integration Services & API Engineering | EmphoraSoft",
+    "description": "NetSuite interface design, data mapping, supported APIs, error recovery and reconciliation.",
+    "primaryKeyword": "NetSuite integration services",
+    "baseline": null,
+    "target": "top positions; not guaranteed"
+  },
+  {
+    "route": "services/customisation/index.html",
+    "title": "Oracle NetSuite Customisation & SuiteCloud Development | EmphoraSoft",
+    "description": "Supported NetSuite configuration, workflows and SuiteCloud extensions with release assurance.",
+    "primaryKeyword": "NetSuite customisation services",
+    "baseline": null,
+    "target": "top positions; not guaranteed"
+  },
+  {
+    "route": "services/administration/index.html",
+    "title": "Oracle NetSuite Administration & Support | EmphoraSoft",
+    "description": "NetSuite administration, role access, configuration governance and controlled application changes.",
+    "primaryKeyword": "NetSuite administration services",
+    "baseline": null,
+    "target": "top positions; not guaranteed"
+  },
+  {
+    "route": "services/managed-services/index.html",
+    "title": "Oracle NetSuite Managed Services & Application Support | EmphoraSoft",
+    "description": "Ongoing NetSuite application support, incident management, release assurance and improvement.",
+    "primaryKeyword": "NetSuite managed services",
+    "baseline": null,
+    "target": "top positions; not guaranteed"
+  },
+  {
+    "route": "products/netsuite-oneworld/index.html",
+    "title": "Oracle NetSuite OneWorld & Multi-Entity ERP | EmphoraSoft",
+    "description": "NetSuite OneWorld consulting for subsidiaries, currencies, intercompany operations and group reporting.",
+    "primaryKeyword": "NetSuite OneWorld consulting",
+    "baseline": null,
+    "target": "top positions; not guaranteed"
+  }
+]
