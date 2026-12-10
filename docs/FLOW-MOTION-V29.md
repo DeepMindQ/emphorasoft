@@ -1,0 +1,2 @@
+# V29 finance accounting scenario
+Manual illustrative accepted expense invoice and duplicate hold. Balanced debit/credit, posting and AP-to-GL reconciliation stage totals. No tax, FX or payment. No live accounting. Existing finance calculator preserved. Browser assertions added.
