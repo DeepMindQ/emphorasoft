@@ -1,0 +1,2 @@
+# V27 OCI scenario
+Additive manual conceptual network request/response and denied access scenario. Existing topology inspector remains intact. Reduced-motion manual steps supported. Tests cover denied boundary and return path. No live network or Oracle deployment.
