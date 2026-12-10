@@ -1,0 +1,2 @@
+# V43 executive workspace
+Added eight navigation destinations, overview with seven workspace links, desktop sticky side navigation, mobile two-column navigation, active section tracking. Existing modules remain rendered and deep links preserved. This is a navigational consolidation, not yet a tabbed single-panel app or persistent scenario store. Browser assertions added; CI and human visual review pending.
