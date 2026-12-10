@@ -117,3 +117,6 @@ svg .motion26-actor rect{stroke:#a8f1ff;stroke-width:2.5;fill:#305d70}
 
 /* V32 bespoke vector artwork */
 .arch32-section{padding-block:24px}.arch32-figure{margin:0 auto;max-width:900px}.arch32-figure img{display:block;width:100%;height:auto;border-radius:10px}.arch32-figure figcaption{font-size:13px;color:inherit;margin-top:9px;text-align:center}
+
+/* V33 editorial rhythm; no permanent hidden state or page-wide transforms */
+.arch32-figure img{transition:box-shadow .25s ease}.arch32-figure:hover img{box-shadow:0 8px 24px #102b3926}@media(prefers-reduced-motion:reduce){.arch32-figure img{transition:none}}

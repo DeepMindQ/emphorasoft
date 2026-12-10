@@ -132,3 +132,26 @@ for(const root of qs(document,'.v7-arch,.v7-topology,.v7-governance'))root.addEv
 for(const root of qs(document,'.v7-agent-flow,.e11-agent')){const nodes=qs(root,'[data-agent-stage],[data-step]');nodes.forEach(n=>n.classList.add('motion23-stage'));const update=()=>{nodes.forEach((n,i)=>{n.classList.remove('motion23-state-flash','motion23-current','motion23-complete');if(n.classList.contains('done')){n.classList.add('motion23-complete');if(!reduce.matches){n.animate([{boxShadow:'inset 0 0 0 2px #80d8e8'},{boxShadow:'inset 0 0 0 2px transparent'}],{duration:600,delay:i*220,fill:'none'})}}if(n.classList.contains('wait')||n.classList.contains('waiting')){n.dataset.motionGate='';n.classList.add('motion23-current')}})};new MutationObserver(update).observe(root,{subtree:true,childList:true,characterData:true});update()}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)all.forEach(x=>x.stop())});reduce.addEventListener('change',()=>all.forEach(x=>x.stop()));
 })();
+
+/* V33: one-shot, non-blocking editorial reveals. Content is never hidden. */
+(()=>{'use strict';
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ if(!('IntersectionObserver' in window)||!Element.prototype.animate)return;
+ const selector='main .v7-heading,main .f12-heading,main .tech-intro,main .es-intro,main .e11-trust-head,main .arch32-figure,main .related-grid,main .cd-grid,main .es-capabilities';
+ const targets=[...document.querySelectorAll(selector)].filter(n=>!n.closest('[hidden],footer,.motion23-controls,.client-marquee'));
+ const animations=new Set(),seen=new WeakSet();let observer;
+ const cancel=()=>{animations.forEach(a=>a.cancel());animations.clear()};
+ function reveal(n){
+   if(seen.has(n)||reduce.matches||document.hidden)return;
+   seen.add(n);n.dataset.reveal33='seen';observer.unobserve(n);
+   const items=n.matches('.related-grid,.cd-grid,.es-capabilities')?[...n.children].slice(0,6):[n];
+   items.forEach((el,i)=>{if(el.getBoundingClientRect().width===0)return;
+     const a=el.animate([{opacity:.78,transform:'translateY(8px)'},{opacity:1,transform:'translateY(0)'}],{duration:460,delay:i*55,easing:'cubic-bezier(.2,.65,.3,1)',fill:'none'});animations.add(a);a.onfinish=a.oncancel=()=>animations.delete(a);
+   });
+ }
+ observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)reveal(e.target)}),{threshold:0,rootMargin:'0px 0px -8% 0px'});
+ function sync(){cancel();observer.disconnect();if(!reduce.matches)targets.filter(n=>!seen.has(n)).forEach(n=>observer.observe(n))}
+ reduce.addEventListener('change',sync);document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel();else sync()});
+ document.addEventListener('focusin',e=>{const n=e.target.closest(selector);if(n){seen.add(n);observer.unobserve(n);cancel()}});
+ sync();
+})();
