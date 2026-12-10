@@ -1,0 +1,2 @@
+# V34 mobile architecture and audit correction
+Vertical scenario composition at <=600px; sequence diagram has a mobile message list tied to existing scenario and step states. Desktop SVG retained. Touch controls, narrow-screen checks and explicit caption contrast. Phase 1 logo test migrated from intentionally removed button to 39 original logos, image decode, duplicate accessibility and reduced-motion manual access; strict failure gate retained. Await CI.
