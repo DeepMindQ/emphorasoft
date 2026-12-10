@@ -1,0 +1,62 @@
+[
+  {
+    "legacy": "/about-us",
+    "proposed": "/about/",
+    "source": "Public search result observed 2026-12-10",
+    "status": "candidate; verify equivalence, canonical host, backlinks, indexed URL and actual HTTP redirect before release"
+  },
+  {
+    "legacy": "/netsuite-erp-solutions",
+    "proposed": "/products/netsuite-erp/",
+    "source": "Public search result observed 2026-12-10",
+    "status": "candidate; verify equivalence, canonical host, backlinks, indexed URL and actual HTTP redirect before release"
+  },
+  {
+    "legacy": "/netsuite-consulting",
+    "proposed": "/services/consulting/",
+    "source": "Public search result observed 2026-12-10",
+    "status": "candidate; verify equivalence, canonical host, backlinks, indexed URL and actual HTTP redirect before release"
+  },
+  {
+    "legacy": "/netsuite-implementation",
+    "proposed": "/services/implementation/",
+    "source": "Public search result observed 2026-12-10",
+    "status": "candidate; verify equivalence, canonical host, backlinks, indexed URL and actual HTTP redirect before release"
+  },
+  {
+    "legacy": "/netsuite-integration",
+    "proposed": "/services/integration/",
+    "source": "Public search result observed 2026-12-10",
+    "status": "candidate; verify equivalence, canonical host, backlinks, indexed URL and actual HTTP redirect before release"
+  },
+  {
+    "legacy": "/netsuite-administration",
+    "proposed": "/services/administration/",
+    "source": "Public search result observed 2026-12-10",
+    "status": "candidate; verify equivalence, canonical host, backlinks, indexed URL and actual HTTP redirect before release"
+  },
+  {
+    "legacy": "/netsuite-managed-services",
+    "proposed": "/services/managed-services/",
+    "source": "Public search result observed 2026-12-10",
+    "status": "candidate; verify equivalence, canonical host, backlinks, indexed URL and actual HTTP redirect before release"
+  },
+  {
+    "legacy": "/suiteapps",
+    "proposed": "/products/suiteapps/",
+    "source": "Public search result observed 2026-12-10",
+    "status": "candidate; verify equivalence, canonical host, backlinks, indexed URL and actual HTTP redirect before release"
+  },
+  {
+    "legacy": "/suitecommerce-implementation",
+    "proposed": "/services/suitecommerce/",
+    "source": "Public search result observed 2026-12-10",
+    "status": "candidate; verify equivalence, canonical host, backlinks, indexed URL and actual HTTP redirect before release"
+  },
+  {
+    "legacy": "/our-partners/",
+    "proposed": "/customer-stories/",
+    "source": "Public search result observed 2026-12-10",
+    "status": "candidate; verify equivalence, canonical host, backlinks, indexed URL and actual HTTP redirect before release"
+  }
+]

@@ -1,0 +1,9 @@
+# Search release gate — not authorised for production yet
+1. Export Search Console indexed pages, queries, impressions, clicks, CTR, position and country/device dimensions for the current domain, plus backlink/traffic landing pages. Baseline currently unavailable.
+2. Choose canonical host and map all legacy URLs to equivalent content. Ten initial candidates are based on public search results; not a complete migration.
+3. Preserve existing URLs where practical, otherwise permanent server-side redirects (301/308), validate final destination and no redirect chains. Retain existing legal URLs.
+4. Complete technical, visual and editorial acceptance, including M09; verify Oracle capability claims and customer references.
+5. Only on the approved production host, remove preview noindex, add exact self-referencing canonical URLs, generate XML sitemap containing only approved canonical indexable 200 URLs, publish robots.txt with correct sitemap URL, verify snippets and crawlability. Do not deploy the production sitemap to the noindex review branch. Keep preview noindex and separate from production.
+6. Verify Google Search Console ownership; submit production sitemap, inspect priority URLs and monitor indexing. Measure commercial enquiries and organic conversions. Do not use bulk fabricated content or paid manipulative backlinks.
+7. Obtain authentic references, customer-approved case studies, Oracle partner profile consistency and original technical research. No claim of #1 or first-page ranking without country/device/date-specific measurement.
+8. Google official guidance: https://developers.google.com/search/docs/fundamentals/seo-starter-guide ; https://developers.google.com/search/docs/fundamentals/ai-optimization-guide ; https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes .

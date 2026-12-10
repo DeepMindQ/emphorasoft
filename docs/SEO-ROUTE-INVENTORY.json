@@ -1,0 +1,282 @@
+[
+  {
+    "source": "about/index.html",
+    "proposedProductionPath": "/about/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "ai-lab/index.html",
+    "proposedProductionPath": "/ai-lab/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "contact/index.html",
+    "proposedProductionPath": "/contact/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "customer-stories/index.html",
+    "proposedProductionPath": "/customer-stories/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "executive-studio/index.html",
+    "proposedProductionPath": "/executive-studio/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "global-presence/index.html",
+    "proposedProductionPath": "/global-presence/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "index.html",
+    "proposedProductionPath": "/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "industries/financial-services/index.html",
+    "proposedProductionPath": "/industries/financial-services/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "industries/food-beverages/index.html",
+    "proposedProductionPath": "/industries/food-beverages/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "industries/global-enterprises/index.html",
+    "proposedProductionPath": "/industries/global-enterprises/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "industries/health-beauty/index.html",
+    "proposedProductionPath": "/industries/health-beauty/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "industries/healthcare/index.html",
+    "proposedProductionPath": "/industries/healthcare/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "industries/index.html",
+    "proposedProductionPath": "/industries/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "industries/manufacturing/index.html",
+    "proposedProductionPath": "/industries/manufacturing/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "industries/professional-services/index.html",
+    "proposedProductionPath": "/industries/professional-services/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "industries/retail-distribution/index.html",
+    "proposedProductionPath": "/industries/retail-distribution/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "industries/technology/index.html",
+    "proposedProductionPath": "/industries/technology/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "insights/ai-governance/index.html",
+    "proposedProductionPath": "/insights/ai-governance/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "insights/cloud-foundation-decision/index.html",
+    "proposedProductionPath": "/insights/cloud-foundation-decision/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "insights/erp-selection/index.html",
+    "proposedProductionPath": "/insights/erp-selection/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "insights/finance-close-assurance/index.html",
+    "proposedProductionPath": "/insights/finance-close-assurance/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "insights/index.html",
+    "proposedProductionPath": "/insights/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "insights/integration-design/index.html",
+    "proposedProductionPath": "/insights/integration-design/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "insights/transaction-recovery-engineering/index.html",
+    "proposedProductionPath": "/insights/transaction-recovery-engineering/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "insights/transformation-value-realisation/index.html",
+    "proposedProductionPath": "/insights/transformation-value-realisation/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "knowledge-centre/index.html",
+    "proposedProductionPath": "/knowledge-centre/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "products/accnu/index.html",
+    "proposedProductionPath": "/products/accnu/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "products/index.html",
+    "proposedProductionPath": "/products/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "products/netsuite-erp/index.html",
+    "proposedProductionPath": "/products/netsuite-erp/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "products/netsuite-oneworld/index.html",
+    "proposedProductionPath": "/products/netsuite-oneworld/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "products/netsuite-openair/index.html",
+    "proposedProductionPath": "/products/netsuite-openair/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "products/netsuite-pbcs/index.html",
+    "proposedProductionPath": "/products/netsuite-pbcs/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "products/suiteapps/index.html",
+    "proposedProductionPath": "/products/suiteapps/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "search/index.html",
+    "proposedProductionPath": "/search/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "services/administration/index.html",
+    "proposedProductionPath": "/services/administration/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "services/consulting/index.html",
+    "proposedProductionPath": "/services/consulting/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "services/customisation/index.html",
+    "proposedProductionPath": "/services/customisation/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "services/implementation/index.html",
+    "proposedProductionPath": "/services/implementation/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "services/index.html",
+    "proposedProductionPath": "/services/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "services/integration/index.html",
+    "proposedProductionPath": "/services/integration/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "services/licensing/index.html",
+    "proposedProductionPath": "/services/licensing/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "services/managed-services/index.html",
+    "proposedProductionPath": "/services/managed-services/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "services/suitecommerce/index.html",
+    "proposedProductionPath": "/services/suitecommerce/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "solutions/ai/index.html",
+    "proposedProductionPath": "/solutions/ai/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "solutions/analytics/index.html",
+    "proposedProductionPath": "/solutions/analytics/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "solutions/cx/index.html",
+    "proposedProductionPath": "/solutions/cx/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "solutions/database/index.html",
+    "proposedProductionPath": "/solutions/database/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "solutions/epm/index.html",
+    "proposedProductionPath": "/solutions/epm/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "solutions/fusion-erp/index.html",
+    "proposedProductionPath": "/solutions/fusion-erp/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "solutions/hcm/index.html",
+    "proposedProductionPath": "/solutions/hcm/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "solutions/index.html",
+    "proposedProductionPath": "/solutions/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "solutions/integration/index.html",
+    "proposedProductionPath": "/solutions/integration/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "solutions/legacy/index.html",
+    "proposedProductionPath": "/solutions/legacy/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "solutions/netsuite/index.html",
+    "proposedProductionPath": "/solutions/netsuite/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "solutions/oci/index.html",
+    "proposedProductionPath": "/solutions/oci/",
+    "releaseStatus": "not approved; preview noindex"
+  },
+  {
+    "source": "solutions/scm/index.html",
+    "proposedProductionPath": "/solutions/scm/",
+    "releaseStatus": "not approved; preview noindex"
+  }
+]
