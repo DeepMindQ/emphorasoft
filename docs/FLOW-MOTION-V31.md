@@ -1,0 +1,2 @@
+# V31 enterprise dependencies
+Nine linked Oracle practices; five manually selected conceptual scenarios. OCI review is not presented as transaction routing, AI stops at review. No live operations or mandatory stack claims. Existing homepage untouched. Browser assertions added.

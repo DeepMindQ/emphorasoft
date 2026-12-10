@@ -111,3 +111,6 @@ svg .motion26-actor rect{stroke:#a8f1ff;stroke-width:2.5;fill:#305d70}
 
 /* V30 batch quantities and quality gate */
 .supply30-nodes{grid-template-columns:repeat(4,minmax(0,1fr))}.supply30-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}.supply30-metrics>div{display:grid;gap:5px;padding:10px;border:1px solid #658795;background:#193c4d;min-width:0}.supply30-metrics small{font-size:11px;color:#d1e3eb;overflow-wrap:anywhere}.supply30-metrics strong{font-size:23px;color:#fff;font-variant-numeric:tabular-nums}.supply30 .supply30-status{margin:12px 0 0;color:#e8f5f8}@media(max-width:700px){.supply30-nodes,.supply30-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* V31 enterprise dependencies */
+.enterprise31 h2{color:#fff;font-size:clamp(1.5rem,3vw,2.2rem);margin:0 0 10px}.enterprise31-nodes a{color:#b9e4ef;font-size:12px;text-decoration:underline;min-height:28px;display:inline-flex;align-items:center;gap:4px}.enterprise31-nodes .enterprise31-unused{background:#142c38;border-style:dashed}.enterprise31-evidence{margin-top:16px;padding:12px;border:1px solid #658795;color:#e8f5f8}.enterprise31-evidence p{margin:6px 0 0}.enterprise31-nodes a:focus-visible{outline:2px solid #a8f1ff;outline-offset:3px}
