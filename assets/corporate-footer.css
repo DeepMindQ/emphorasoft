@@ -129,3 +129,5 @@ body.home-v36>header{position:sticky;top:0;z-index:100;box-shadow:0 3px 14px #00
 
 /* V37 explicit accessible editorial tags */
 .ek16-tag,.f12-int-layout>div>.f12-tag{color:#d8f4ff!important;background:#173745!important;padding:4px 7px;border-radius:2px;display:inline-block}.studio36-export{margin-top:12px;display:flex;flex-wrap:wrap;gap:10px}.studio36-export button{min-height:44px;padding:8px 12px;border:1px solid #527384;background:#e7f0f3;color:#163643;cursor:pointer}
+
+.decision38 form label{display:grid;gap:5px;font-size:13px;margin:12px 0;color:#163643}.decision38 select{width:100%;min-height:44px;background:#fff;color:#163643;border:1px solid #7895a2;padding:8px}.decision38-result{margin:14px 0;padding:12px;background:#e7f0f3;color:#163643;overflow-wrap:anywhere}.decision38 form a{color:#15546b;text-decoration:underline}.decision38 .studio36-export p{font-size:13px}.decision38 form p{font-size:13px}
