@@ -37,7 +37,7 @@ function timeline(root,selector){const bars=qs(root,selector);const ranges=bars.
 qs(document,'.v7-sequence').forEach(sequence);
 qs(document,'[data-theme-art]').forEach(r=>{if(r.querySelector('svg'))theme(r);else if(r.querySelector('.gd-process'))htmlFlow(r.querySelector('.gd-process'),qs(r,'.gd-process>li'),'business process')});
 for(const [selector,nodes,kind] of [['.tech-flow','.tech-node','reference architecture'],['.v7-lineage','button','data lineage'],['.v7-valuechain','button','value chain'],['.v7-swim','.v7-task','transaction swimlane'],['.p13-swim','span:not(:empty)','transaction swimlane'],['.p13-nodes,.p13-lifecycle,.p13-journey,.p13-lineage,.p13-stack','.p13-node','practice process'],['.ec14-flow','.ec14-node','delivery process'],['.f12-contract-foot','span','message contract'],['.gf-ns-path',':scope > div','order-to-cash'],['.gf-mobile-lanes','li','mobile order-to-cash'],['.gm-chain ol','li','manufacturing value chain'],['.gd-milestones','article','delivery methodology'],['.gr-figure ol','li','reconciliation hierarchy']]){
- qs(document,selector).forEach(r=>htmlFlow(r,qs(r,nodes).filter(n=>clean(n.textContent)!=='·'),kind,{noToken:r.classList.contains('v7-swim')||r.classList.contains('p13-swim')?false:false}));
+ qs(document,selector).forEach(r=>htmlFlow(r,qs(r,nodes).filter(n=>clean(n.textContent)!=='·'),kind,{noToken:false}));
 }
 qs(document,'.f12-fin-visual').forEach(r=>{const flow=qs(r,'.f12-fin-flow');htmlFlow(r,[qs(flow[0]||r,':scope > div'),...qs(r,'.f12-fin-wide'),qs(flow[1]||r,':scope > div')],'accounting flow',{noToken:true})});
 qs(document,'.gf-ledger').forEach(r=>htmlFlow(r,[qs(r,'.gf-ledger-inputs>div'),...qs(r,'.gf-ledger-stage')],'accounting flow',{noToken:true}));

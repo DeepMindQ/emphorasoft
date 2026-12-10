@@ -1,0 +1,30 @@
+name: Flow motion V23 assurance
+on:
+  push:
+    branches: [motion-v23-review, global-design-m01-m09]
+    paths:
+      - 'assets/corporate-footer.css'
+      - 'assets/footer-v22.js'
+      - 'tools/motion-v23-browser.mjs'
+      - '.github/workflows/motion-v23.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check assets/footer-v22.js
+      - run: npm install --no-save --package-lock=false playwright @axe-core/playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node tools/motion-v23-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: motion-v23-evidence
+          path: motion-evidence/
